@@ -1,0 +1,198 @@
+.parent{
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+    position:absolute
+}
+#a1{
+    top:0px;
+    left:0px;
+    background-color: black;
+}
+#a2{
+    top:0px;
+    left:200px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a3{
+    top:0px;
+    left:400px;
+    background-color: black;
+}
+#a4{
+    top:0px;
+    left:600px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a5{
+    top:0px;
+    left:800px;
+    background-color: black;
+}
+#a6{
+    top:0px;
+    left:1000px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a7{
+    top:0px;
+    left:1200px;
+    background-color: black;
+}
+#a8{
+    top:0px;
+    left:1400px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a9{
+    top:200px;
+    left:0px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a10{
+    top:200px;
+    left:200px;
+    background-color:black;
+}
+#a11{
+    top:200px;
+    left:400px;
+    background-color:white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a12{
+    top:200px;
+    left:600px;
+    background-color: black;
+}
+#a13{
+    top:200px;
+    left:800px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a14{
+    top:200px;
+    left:1000px;
+    background-color: black;
+}
+#a15{
+    top:200px;
+    left:1200px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a16{
+    top:200px;
+    left:1400px;
+    background-color: black;
+}
+#a17{
+    top:400px;
+    left:0px;
+    background-color: black;
+}
+#a18{
+    top:400px;
+    left:200px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a19{
+    top:400px;
+    left:400px;
+    background-color: black;
+}
+#a20{
+    top:400px;
+    left:600px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a21{
+    top:400px;
+    left:800px;
+    background-color: black;
+}
+#a22{
+    top:400px;
+    left:1000px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a23{
+    top:400px;
+    left:1200px;
+    background-color: black;
+}
+#a24{
+    top:400px;
+    left:1400px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a25{
+    top:600px;
+    left:0px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a26{
+    top:600px;
+    left:200px;
+    background-color:black;
+}
+#a27{
+    top:600px;
+    left:400px;
+    background-color:white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a28{
+    top:600px;
+    left:600px;
+    background-color: black;
+}
+#a29{
+    top:600px;
+    left:800px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a30{
+    top:600px;
+    left:1000px;
+    background-color: black;
+}
+#a31{
+    top:600px;
+    left:1200px;
+    background-color: white;
+    background-image: url(img.png);
+    background-size: cover;
+}
+#a32{
+    top:600px;
+    left:1400px;
+    background-color: black;
+}
