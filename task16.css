@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+#nav {
+  display: flex;
+  justify-content: flex-end;
+  padding: 25px 50px;
+  background-color: #0d0d0d;
+  border-bottom: 1px solid #222222;
+}
+
+#nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 28px;
+  font-size: 15px;
+}
+
+#nav a#active {
+  color: #777777;
+}
+
+#main {
+  display: flex;
+  width: 1200px;
+  margin: 35px auto;
+}
+
+#left {
+  width: 590px;
+  height: 520px;
+  background-color: #111111;
+  background-image: url("/sources/m1.png");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #2a2a2a;
+  margin-right: 20px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#left h1 {
+  color: #dddddd;
+  text-shadow: 1px 10px 10px#0d0d0d;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+#left p {
+  font-size: 16px;
+  color: #aaaaaa;
+  margin-bottom: 22px;
+  text-shadow: 1px 10px 10px#0d0d0d;
+}
+
+#btn {
+  padding: 10px 22px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  box-shadow: 1px 10px 10px#0d0d0d;
+}
+
+#right {
+  width: 590px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: space-between;
+}
+
+#box1,
+#box2,
+#box3,
+#box4 {
+  width: 285px;
+  height: 250px;
+  background-color: #111111;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#box1 {
+  background-image: url("");
+}
+
+#box2 {
+  background-image: url("");
+}
+
+#box3 {
+  background-image: url("");
+}
+
+#box4 {
+  background-image: url("");
+}
+
+#right h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+#right p {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+#f1 {
+  position: relative;
+  right: 650px;
+  text-shadow: 3px 1px 3px#dddddd;
+}
